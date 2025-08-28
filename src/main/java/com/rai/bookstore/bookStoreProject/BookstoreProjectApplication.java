@@ -1,0 +1,15 @@
+package com.rai.bookstore.bookStoreProject;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class BookstoreProjectApplication {
+
+	public static void main(String[] args) {
+
+		SpringApplication.run(BookstoreProjectApplication.class, args);
+
+	}
+
+}
